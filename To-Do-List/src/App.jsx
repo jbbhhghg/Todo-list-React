@@ -55,6 +55,7 @@ export default function ToDoList() {
             key={tarea.id}
             tarea={tarea}
             toggleComplete={() => toggleComplete(tarea.id)}
+            eliminarTarea={eliminarTarea} 
           />
         ))}
       </div>
